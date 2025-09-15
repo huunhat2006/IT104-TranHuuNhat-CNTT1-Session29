@@ -1,0 +1,49 @@
+{
+  "student": [
+    {
+      "id": 1,
+      "student_name": "Nguyễn Văn A",
+      "email": "anv@mail.com",
+      "address": "Thanh Xuân, Hà Nội",
+      "phone": "(+84) 631 2097",
+      "status": true,
+      "created_at": "2025-09-01"
+    },
+    {
+      "id": 2,
+      "student_name": "Nguyễn Văn B",
+      "email": "bnb@mail.com",
+      "address": "TP Hồ Chí Minh",
+      "phone": "(+84) 631 2097",
+      "status": false,
+      "created_at": "2025-09-02"
+    },
+    {
+      "id": 3,
+      "student_name": "Trần Văn C",
+      "email": "tvc@mail.com",
+      "address": "Đà Nẵng",
+      "phone": "(+84) 111 2233",
+      "status": true,
+      "created_at": "2025-09-03"
+    },
+    {
+      "id": 4,
+      "student_name": "Lê Thị D",
+      "email": "ltd@mail.com",
+      "address": "Cần Thơ",
+      "phone": "(+84) 222 3344",
+      "status": true,
+      "created_at": "2025-09-04"
+    },
+    {
+      "id": 5,
+      "student_name": "Phạm Văn E",
+      "email": "pve@mail.com",
+      "address": "Huế",
+      "phone": "(+84) 333 4455",
+      "status": false,
+      "created_at": "2025-09-05"
+    }
+  ]
+}
